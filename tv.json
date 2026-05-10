@@ -1,0 +1,17 @@
+{
+  "name": "Каналы",
+  "items": [
+    {
+      "title": "Узбекские каналы",
+      "action": "link:https://iptv-org.github.io/iptv/languages/uzb.m3u",
+      "type": "playlist",
+      "icon": "https://raw.githubusercontent.com/Isfandiyor0112-star/Channels/main/tv.png"
+    },
+    {
+      "title": "Русские каналы",
+      "action": "link:https://iptv-org.github.io/iptv/languages/rus.m3u",
+      "type": "playlist",
+      "icon": "https://raw.githubusercontent.com/Isfandiyor0112-star/Channels/main/tv.png"
+    }
+  ]
+}
